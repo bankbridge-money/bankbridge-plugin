@@ -20,7 +20,7 @@ BankBridge is a remote MCP server at `https://bankbridge.money/api/mcp` that giv
 | "How much did I spend on X?" | `get_spending_summary` (group by category, merchant, month or week) |
 | Find a specific charge or merchant | `search_transactions`, then `get_merchant_history` |
 | Subscriptions and bills | `get_recurring_charges` |
-| "Am I making more than I spend?" | `get_monthly_cashflow` (one call per month, `month: "YYYY-MM"`) |
+| "Am I making more than I spend?" | `get_monthly_cashflow` (`month: "YYYY-MM"`; add `months: 12` for a whole year in one call) |
 | Raw transactions with filters | `list_transactions` (date range, amount, category, account; paginate with `offset`) |
 | Category names to filter by | `list_categories` |
 | Portfolio, gains, dividends | `list_holdings`, `list_investment_transactions` |
